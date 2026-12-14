@@ -73,6 +73,10 @@ h2{font-family:var(--title);font-weight:700;font-size:1.5rem;line-height:1.4;let
 .inside figure{max-width:640px}
 .inside img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px;box-shadow:0 8px 22px rgba(51,35,29,.18)}
 
+.inside .promo{max-width:640px;margin-top:32px}
+.inside video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:2px}
+.inside figcaption{margin-top:8px;color:var(--ink-soft)}
+
 /* 우리 이야기 */
 .story p{font-family:var(--title);font-size:1.25rem;line-height:1.9;max-width:28em}
 .story p+p{margin-top:.8em}
@@ -160,6 +164,13 @@ footer img{width:112px;height:auto;margin-bottom:14px}
       <h2 id="inside-title">책 속 모습</h2>
       <figure>
         <img src="images/detail.jpg" width="1254" height="1254" loading="lazy" alt="펼쳐 놓은 『기억이 피어나는 시간』 속지. 왼쪽에는 따라 쓸 문장이, 오른쪽에는 토끼와 거북이 그림과 필사 줄이 있다">
+      </figure>
+      <figure class="promo">
+        <video controls playsinline preload="metadata" width="1280" height="720" poster="images/promo-poster.jpg">
+          <source src="videos/promo.mp4" type="video/mp4">
+          영상을 볼 수 없는 기기예요. 전화나 이메일로 문의해 주세요.
+        </video>
+        <figcaption>꿈다시 홍보영상</figcaption>
       </figure>
     </div>
   </section>
